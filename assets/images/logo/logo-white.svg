@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   fill="none"
+   height="55"
+   viewBox="0 0 157 55"
+   width="157"
+   version="1.1"
+   id="svg13534"
+   sodipodi:docname="logo-white.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs13538">
+    <rect
+       x="38"
+       y="338"
+       width="510"
+       height="120"
+       id="rect236" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview13536"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="8.3057325"
+     inkscape:cx="77.837807"
+     inkscape:cy="27.45092"
+     inkscape:window-width="2560"
+     inkscape:window-height="1027"
+     inkscape:window-x="0"
+     inkscape:window-y="24"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g868" />
+  <g
+     id="g868"
+     transform="matrix(0.71147838,0,0,0.71147838,-8.3905774,-4.6404159)">
+    <path
+       style="fill:#ffffff;stroke:none;stroke-width:0.119526;stroke-opacity:1"
+       d="m 48.492057,31.383924 10.692409,-0.0792 C 64.533271,18.271785 79.692745,20.79114 87.143138,21.087529 L 97.201927,10.949539 C 59.14501,5.8701677 49.179459,16.099009 48.492057,31.383924 Z"
+       id="path1224"
+       sodipodi:nodetypes="ccccc" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.119526;stroke-opacity:1"
+       d="M 87.143202,21.086082 77.084418,31.065665 C 78.531578,73.268224 56.650033,49.282362 46.432842,58.390711 L 65.362369,78.587486 79.381303,78.42908 69.005706,67.895076 C 91.683034,61.409833 87.783432,40.352082 87.143202,21.086082 Z"
+       id="path1226"
+       sodipodi:nodetypes="ccccccc" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.119526;stroke-opacity:1"
+       d="m 59.184123,31.303544 7.286679,6.890665 -39.680725,40.235142 H 12.612731 Z"
+       id="path1228" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.66281421,0,0,0.85552619,66.993613,-270.81766)"
+       id="text234"
+       style="font-weight:bold;font-size:53.3333px;font-family:'Biggy John';-inkscape-font-specification:'Biggy John Bold';letter-spacing:2.13916px;white-space:pre;shape-inside:url(#rect236);display:inline;fill:#ffffff"><tspan
+         x="38"
+         y="386.99206"
+         id="tspan13714"><tspan
+           style="font-family:'Zeroes 1';-inkscape-font-specification:'Zeroes 1 Bold'"
+           id="tspan13712">cornix</tspan></tspan></text>
+  </g>
+</svg>
